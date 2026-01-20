@@ -1,0 +1,47 @@
+22:18:50.377 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+22:18:51.064 [main] INFO  testCases.TC_001AccountRegisteration - -----Clicked on Registration page-----
+22:18:51.070 [main] INFO  testCases.TC_001AccountRegisteration - -----Entering customer details-----
+22:18:52.846 [main] INFO  testCases.TC_001AccountRegisteration - -----validating expected message-----
+22:18:52.852 [main] INFO  testCases.TC_001AccountRegisteration - finished test executing
+22:24:05.429 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+22:24:06.037 [main] INFO  testCases.TC_001AccountRegisteration - -----Clicked on Registration page-----
+22:24:06.041 [main] INFO  testCases.TC_001AccountRegisteration - -----Entering customer details-----
+22:24:07.995 [main] INFO  testCases.TC_001AccountRegisteration - -----validating expected message-----
+22:24:07.997 [main] INFO  testCases.TC_001AccountRegisteration - finished test executing
+22:24:08.349 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+22:29:02.696 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+22:29:03.284 [main] INFO  testCases.TC_001AccountRegisteration - -----Clicked on Registration page-----
+22:29:03.291 [main] INFO  testCases.TC_001AccountRegisteration - -----Entering customer details-----
+22:29:04.998 [main] INFO  testCases.TC_001AccountRegisteration - -----validating expected message-----
+22:29:05.001 [main] INFO  testCases.TC_001AccountRegisteration - finished test executing
+22:29:05.306 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+22:32:28.206 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+22:32:28.819 [main] INFO  testCases.TC_001AccountRegisteration - -----Clicked on Registration page-----
+22:32:28.828 [main] INFO  testCases.TC_001AccountRegisteration - -----Entering customer details-----
+22:32:30.719 [main] INFO  testCases.TC_001AccountRegisteration - -----validating expected message-----
+22:32:30.723 [main] INFO  testCases.TC_001AccountRegisteration - finished test executing
+22:32:30.792 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+22:40:17.356 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+22:40:19.036 [main] INFO  testCases.TC_001AccountRegisteration - -----Clicked on Registration page-----
+22:40:19.047 [main] INFO  testCases.TC_001AccountRegisteration - -----Entering customer details-----
+22:40:22.641 [main] INFO  testCases.TC_001AccountRegisteration - -----validating expected message-----
+22:40:22.644 [main] INFO  testCases.TC_001AccountRegisteration - finished test executing
+17:53:18.091 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+17:53:18.734 [main] INFO  testCases.TC_001AccountRegisteration - -----Clicked on Registration page-----
+17:53:18.745 [main] INFO  testCases.TC_001AccountRegisteration - -----Entering customer details-----
+17:53:20.770 [main] INFO  testCases.TC_001AccountRegisteration - -----validating expected message-----
+17:53:20.770 [main] INFO  testCases.TC_001AccountRegisteration - finished test executing
+17:53:23.453 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+17:53:24.167 [main] INFO  testCases.TC_001AccountRegisteration - -----Clicked on Registration page-----
+17:53:24.167 [main] INFO  testCases.TC_001AccountRegisteration - -----Entering customer details-----
+17:53:25.782 [main] INFO  testCases.TC_001AccountRegisteration - -----validating expected message-----
+17:53:25.782 [main] INFO  testCases.TC_001AccountRegisteration - finished test executing
+23:19:48.415 [main] INFO  testCases.TC_001AccountRegisteration - -----Starting test case-----
+23:19:49.140 [main] INFO  testCases.TC_001AccountRegisteration - -----Clicked on Registration page-----
+23:19:49.154 [main] INFO  testCases.TC_001AccountRegisteration - -----Entering customer details-----
+23:19:50.924 [main] INFO  testCases.TC_001AccountRegisteration - -----validating expected message-----
+23:19:50.926 [main] INFO  testCases.TC_001AccountRegisteration - finished test executing
+11:52:17.387 [main] INFO  testCases.TC_002LoginTest - ***test case started****
+11:53:37.161 [main] INFO  testCases.TC_002LoginTest - ***test case started****
+11:55:40.475 [main] INFO  testCases.TC_002LoginTest - ***test case started****
+11:55:48.542 [main] INFO  testCases.TC_002LoginTest - *** test case finished***
